@@ -1,19 +1,8 @@
-# Hi, I'm Md Abdul Ahad 👋
+![strong passion for technology](https://pbs.twimg.com/profile_banners/2905138348/1664827663/1500x500)
+### Hi there 🙋🏻‍♂️ My name is Md Abdul Ahad
+#### strong passion for technology
 
-I'm an aspiring full-stack developer based in Japan. I enjoy building web projects and learning how to create useful, easy-to-use applications.
 
-## What I'm working on
-
-- Building a hotel management system
-- Learning PHP, Laravel, jQuery, and Java
-- Practicing through personal projects
-
-## Projects
-
-- [Portfolio](https://github.com/ahadjp/Ahad_Portfolio.github.io)
-- [Travel reservation site](https://github.com/ahadjp/travel)
-- [Chatbot](https://github.com/ahadjp/Chatbot)
-
-## Connect
-
-- [LinkedIn](https://linkedin.com/in/ahadjp/)
+Currently residing and working in Japan, with a strong passion for technology and a clear goal of establishing a career as a full-stack engineer within the Japanese IT industry.
+My journey in information technology began in Bangladesh, where I studied at a specialized IT training center and gained foundational knowledge in web design and development. During this time, I also acquired hands-on experience through a part-time role at an IT company, where I worked with HTML, CSS, JavaScript, hardware repair, and OS installation.
+Although I am presently employed in the service industry, I remain deeply committed to my professional growth in tech. I actively enhance my technical skill set through self-paced online courses on platforms such as Udemy and engage in regular coding practice to stay current with industry standards.
